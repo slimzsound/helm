@@ -1,0 +1,20 @@
+apiVersion: v1
+entries:
+  openresty-art:
+  - apiVersion: v2
+    appVersion: 1.19.9.1-centos-rpm
+    created: "2026-06-26T14:14:35.596541667+03:00"
+    description: My vision of openresty application
+    digest: 9ec401eac70f7c58ac8e9abccfb08b8cde35303192d89901291e0c43422a24c5
+    home: not_yet
+    kubeVersion: '>= 1.19.0'
+    maintainers:
+    - email: thebartsoul@gmail.com
+      name: Serj Cheese
+      url: not_yet
+    name: openresty-art
+    type: application
+    urls:
+    - https://github.com/slimzsound/helm.git/openresty-art-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-06-26T14:14:35.59593447+03:00"
